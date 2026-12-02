@@ -144,15 +144,25 @@
       }
     },
     {
+      "id": 45,
+      "title": "LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training",
+      "authors": "S. Lee, S. Hong, S. Han, **J. Lee**, C. Park, H. Lim",
+      "venue": "AAAI 2027",
+      "venueType": "acl",
+      "venueFull": "The Forty-First AAAI Conference on Artificial Intelligence (AAAI-27), Main Technical Track",
+      "year": 2027,
+      "citations": 0,
+      "links": {}
+    },
+    {
       "id": 29,
       "title": "Answer-Conditioned Chains of Thought Degrade Verifiable-Reasoning Distillation in Large Language Models",
       "authors": "**J. Lee**, S. Lee, S. Son, D.J. Lee, S. Han, S. Eo, H. Lim",
-      "venue": "arXiv",
-      "venueType": "preprint",
-      "venueFull": "arXiv preprint arXiv:2607.14552",
-      "year": 2026,
+      "venue": "AAAI 2027",
+      "venueType": "acl",
+      "venueFull": "The Forty-First AAAI Conference on Artificial Intelligence (AAAI-27), Main Technical Track",
+      "year": 2027,
       "citations": 0,
-      "preprint": true,
       "links": {
         "project": "answer-leakage/",
         "arxiv": "https://arxiv.org/abs/2607.14552",
