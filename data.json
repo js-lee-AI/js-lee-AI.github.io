@@ -152,7 +152,9 @@
       "venueFull": "The Forty-First AAAI Conference on Artificial Intelligence (AAAI-27), Main Technical Track",
       "year": 2027,
       "citations": 0,
-      "links": {}
+      "links": {
+        "arxiv": "https://arxiv.org/abs/2612.03679"
+      }
     },
     {
       "id": 29,
