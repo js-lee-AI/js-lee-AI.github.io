@@ -157,7 +157,7 @@
     {
       "id": 29,
       "title": "Answer-Conditioned Chains of Thought Degrade Verifiable-Reasoning Distillation in Large Language Models",
-      "authors": "**J. Lee**, S. Lee, S. Son, D.J. Lee, S. Han, S. Eo, H. Lim",
+      "authors": "**J. Lee**, S. Lee, D.J. Lee, S. Son, S. Han, S. Eo, H. Lim",
       "venue": "AAAI 2027",
       "venueType": "acl",
       "venueFull": "The Forty-First AAAI Conference on Artificial Intelligence (AAAI-27), Main Technical Track",
